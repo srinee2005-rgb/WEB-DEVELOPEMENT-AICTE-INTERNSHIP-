@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>VaultofCodes - Certificate Verifier</title>
+  <link rel="stylesheet" href="task2_style.css"/>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <!-- Branding Header -->
+  <header class="brand-header">
+    <img src="logo.png" alt="VaultofCodes Logo" class="brand-logo" />
+    <h1 class="brand-title">VaultofCodes</h1>
+  </header>
+
+  <!-- Main Section -->
+  <main>
+    <div class="page-intro">
+      <h2>Certificate Verifier</h2>
+      <p>Enter your registered Email or Student ID to verify your certificate and view your progress.</p>
+    </div>
+
+    <div class="container">
+      <label for="identifier" class="input-label">Email Address or Student ID</label>
+      <input id="identifier" type="text" placeholder="e.g. john@example.com or VOC12345" />
+      <button onclick="verifyStudent()">Verify Certificate</button>
+    </div>
+
+    <div class="spinner hidden"></div>
+    <div id="result"></div>
+  </main>
+
+  <!-- Toast notification -->
+  <div id="toast"></div>
+
+  <script src="task2_dummy.js"></script>
+</body>
+</html>

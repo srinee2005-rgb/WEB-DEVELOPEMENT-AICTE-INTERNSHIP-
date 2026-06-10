@@ -1,0 +1,404 @@
+/* ── RESET & BASE ── */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  /* GRADIENT BACKGROUND */
+  background: linear-gradient(135deg, #1a237e 0%, #1565c0 40%, #0288d1 100%);
+  min-height: 100vh;
+  color: #222222;
+}
+
+/* ── BRANDING HEADER ── */
+.brand-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 22px 0;
+  background-color: #ffffff;
+  border-bottom: 2px solid #e0e7ff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.brand-logo {
+  height: 48px;
+  width: auto;
+}
+
+.brand-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1a237e;
+  font-family: 'Segoe UI', sans-serif;
+  letter-spacing: 0.5px;
+}
+
+/* ── PAGE INTRO ── */
+.page-intro {
+  text-align: center;
+  padding: 40px 20px 14px;
+}
+
+.page-intro h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 10px;
+  /* CSS ANIMATION on heading */
+  animation: slideDown 0.6s ease both;
+}
+
+.page-intro p {
+  font-size: 0.97rem;
+  color: rgba(255, 255, 255, 0.85);
+  max-width: 480px;
+  margin: 0 auto;
+  line-height: 1.7;
+  /* CSS ANIMATION on paragraph */
+  animation: slideDown 0.8s ease both;
+}
+
+@keyframes slideDown {
+  0%   { opacity: 0; transform: translateY(-20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* ── CONTAINER BOX — BLUR GLASS EFFECT ── */
+.container {
+  max-width: 500px;
+  margin: 28px auto;
+  padding: 32px 30px;
+  /* GLASSMORPHISM / BLUR GLASS */
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  /* CSS ANIMATION on container */
+  animation: fadeInUp 0.7s ease both;
+}
+
+/* ── INPUT LABEL ── */
+.input-label {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 8px;
+  letter-spacing: 0.3px;
+}
+
+/* ── INPUT FIELD — with transition ── */
+input[type="text"] {
+  width: 100%;
+  padding: 13px 16px;
+  font-size: 15px;
+  margin-bottom: 18px;
+  border: 1.5px solid rgba(255, 255, 255, 0.5);
+  border-radius: 8px;
+  box-sizing: border-box;
+  /* CSS TRANSITION on input */
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+  outline: none;
+  font-family: 'Segoe UI', sans-serif;
+  background: rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+}
+
+input[type="text"]::placeholder {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+input[type="text"]:focus {
+  border-color: #ffffff;
+  background: rgba(255, 255, 255, 0.35);
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.2);
+}
+
+/* ── BUTTON — with transition ── */
+button {
+  width: 100%;
+  padding: 13px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #1a237e;
+  background-color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  /* CSS TRANSITION on button */
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.15s ease, box-shadow 0.25s ease;
+  font-family: 'Segoe UI', sans-serif;
+  letter-spacing: 0.4px;
+}
+
+button:hover {
+  background-color: #e3f2fd;
+  color: #0d47a1;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+/* ── RESULT CARD — GLASS STYLE + CSS ANIMATION ── */
+.card {
+  background: rgba(255, 255, 255, 0.97);
+  border-radius: 16px;
+  padding: 32px 30px;
+  margin: 20px auto;
+  max-width: 700px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.15);
+  /* CSS ANIMATION on result card appearing */
+  animation: fadeInUp 0.5s ease-in-out;
+}
+
+@keyframes fadeInUp {
+  0%   { opacity: 0; transform: translateY(30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* ── STUDENT PHOTO ── */
+.card img {
+  max-width: 110px;
+  border-radius: 50%;
+  margin-bottom: 14px;
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.18);
+  object-fit: cover;
+  border: 4px solid #e8f0fe;
+}
+
+/* ── CARD HEADINGS ── */
+.card h3 {
+  margin-top: 0;
+  color: #1a237e;
+  text-align: center;
+  font-size: 1.25rem;
+  margin-bottom: 6px;
+}
+
+.card h4 {
+  margin-top: 18px;
+  color: #333333;
+  font-size: 1rem;
+  text-align: left;
+  border-bottom: 1px solid #eeeeee;
+  padding-bottom: 6px;
+  margin-bottom: 10px;
+}
+
+/* ── CARD PARAGRAPHS ── */
+.card p {
+  text-align: left;
+  color: #444444;
+  margin: 7px 0;
+  font-size: 0.93rem;
+}
+
+/* ── ASSIGNMENT STATUS BADGES ── */
+.assignment-status {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.assignment-status span {
+  background: #e8f0fe;
+  color: #1a237e;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+  border: 1px solid #c5cae9;
+}
+
+/* ── CERTIFICATE LINK — with transition ── */
+.card a {
+  display: inline-block;
+  margin-top: 14px;
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.93rem;
+  padding: 9px 20px;
+  border: 1.5px solid #007bff;
+  border-radius: 6px;
+  /* CSS TRANSITION on link */
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+.card a:hover {
+  background-color: #007bff;
+  color: #ffffff;
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+/* ── CHART SECTION ── */
+.chart-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 22px;
+}
+
+.chart-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 120px;
+  text-align: center;
+}
+
+.chart-item p {
+  margin: 6px 0 0 0;
+  font-size: 13px;
+  color: #333333;
+  text-align: center;
+}
+
+canvas {
+  max-width: 100%;
+  height: auto !important;
+}
+
+/* ── SPINNER ── */
+.spinner {
+  border: 5px solid rgba(255, 255, 255, 0.3);
+  border-top: 5px solid #ffffff;
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  animation: spin 0.9s linear infinite;
+  margin: 28px auto;
+}
+
+@keyframes spin {
+  0%   { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.hidden {
+  display: none;
+}
+
+/* ── TOAST NOTIFICATION ── */
+.toast {
+  visibility: hidden;
+  min-width: 230px;
+  background-color: #1a237e;
+  color: #ffffff;
+  text-align: center;
+  border-radius: 8px;
+  padding: 14px 20px;
+  position: fixed;
+  z-index: 999;
+  left: 50%;
+  bottom: 30px;
+  transform: translateX(-50%);
+  opacity: 0;
+  transition: opacity 0.5s ease, bottom 0.5s ease;
+  font-size: 0.88rem;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+}
+
+.toast.show {
+  visibility: visible;
+  opacity: 1;
+  bottom: 52px;
+}
+
+/* ══════════════════════════════════
+   RESPONSIVE — MEDIA QUERIES
+   Breakpoint 1: Tablet (max 768px)
+   Breakpoint 2: Mobile (max 480px)
+══════════════════════════════════ */
+
+/* Tablet */
+@media (max-width: 768px) {
+  .brand-title {
+    font-size: 22px;
+  }
+
+  .page-intro h2 {
+    font-size: 1.5rem;
+  }
+
+  .container {
+    max-width: 90%;
+    margin: 24px auto;
+    padding: 26px 22px;
+  }
+
+  .card {
+    max-width: 90%;
+    margin: 18px auto;
+    padding: 26px 22px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .brand-header {
+    padding: 16px 12px;
+    gap: 10px;
+  }
+
+  .brand-title {
+    font-size: 18px;
+  }
+
+  .brand-logo {
+    height: 36px;
+  }
+
+  .page-intro {
+    padding: 28px 16px 10px;
+  }
+
+  .page-intro h2 {
+    font-size: 1.3rem;
+  }
+
+  .page-intro p {
+    font-size: 0.9rem;
+  }
+
+  .container {
+    margin: 16px 12px;
+    padding: 22px 16px;
+  }
+
+  .card {
+    margin: 14px 12px;
+    padding: 22px 16px;
+  }
+
+  button {
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  input[type="text"] {
+    font-size: 14px;
+    padding: 11px 14px;
+  }
+
+  .assignment-status span {
+    font-size: 12px;
+    padding: 4px 10px;
+  }
+}
